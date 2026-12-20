@@ -1,4 +1,4 @@
-![Oniyudi Banner Image](./banner.png)
+![Oniyudi Banner Image](./banner_profile.png)
 
 ## Um pouco sobre mim...
 
