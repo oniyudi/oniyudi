@@ -1,3 +1,5 @@
+![Oniyudi Banner Image](./banner.png)
+
 ## Um pouco sobre mim...
 
 Salve, sou estudante de Bacharelado em Ciência da Computação e formação técnica em informática, focando meus estudos na área de ciência de dados, devOps e cibersegurança. Mas no decorrer de meus estudos pude ter contato e desenvolver algumas aplicações back e front end para o grupo de pesquisa Terra em Bytes do IFSP Campus Presidente Epitácio, criando suluções sólidas em TypeScript, API REST, React, Python, etc.
@@ -6,7 +8,7 @@ No decorrer de minha tragetória acadêmica, consolidei bases para o desenvolvim
 
 sou fascinado em entender como as técnologias do mundo funcionam, indo desde os algoritmos que a compoem até como se dá as interações entre elas. Procuro por novidades na área tech, procurando estar sempre atualizado sobre as novas tendências e no constante aprendizado.
 - 🎓 Cursando Bacharelado em Ciência da Computação no IFSP - Presidente Epitácio.
-- 🌱 Aprendendo mais sobre React, Python, Ciência de Dados e cibersegurança.
+- 🌱 Aprendendo mais sobre LangChain, Python, Ciência de Dados e cibersegurança.
 
 ## Minhas Skills
 
